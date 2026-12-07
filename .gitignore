@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+data/*
+!data/local-media/
+data/local-media/*
+!data/local-media/section-draw.mp4
+dist/
+node_modules/

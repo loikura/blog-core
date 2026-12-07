@@ -1,0 +1,17 @@
+{
+  "name": "yorunote",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/local.mjs"
+  },
+  "dependencies": {
+    "bangumi-data": "0.3.239",
+    "opencc-js": "1.4.2"
+  }
+}

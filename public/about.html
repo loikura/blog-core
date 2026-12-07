@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <style>html{background:#0b101d;color-scheme:dark}html[data-route-cut="loading"]::before{content:"";position:fixed;inset:0;z-index:200;pointer-events:none;background:#030305}</style>
+  <script src="/route.js"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff1f5">
+  <title>关于小站 · オタクのひみつきち</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/site-dock.css">
+  <script type="module" src="/site-dock.js"></script>
+  <script type="module" src="/site.js"></script>
+  <script type="module" src="/about-motion.js"></script>
+  <script type="module" src="/pet-widget.js"></script>
+</head>
+<body class="about-document">
+<canvas class="weather-layer" id="about-weather" aria-hidden="true"></canvas>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/#top" data-route aria-label="オタクのひみつきち首页"><img class="brand-avatar" src="/media/site-avatar.webp" alt="" width="32" height="32"><span lang="ja">オタクのひみつきち</span></a>
+    <button class="manage-button" id="manage" type="button"><span id="manage-label">站长入口</span></button>
+  </div>
+</header>
+<div class="site-dock">
+  <div class="site-dock-paper">
+    <button class="site-dock-tab" type="button" aria-controls="site-dock-links" aria-expanded="false">导航</button>
+    <nav class="site-dock-links" id="site-dock-links" aria-label="主导航" inert>
+      <a href="/#top" data-route>首页</a>
+      <a href="/collection" data-route>动漫碎碎念</a>
+      <a href="/screening" data-route>放映室</a>
+      <a href="/studio" data-route>制作站</a>
+      <a href="/ratings" data-route>番剧评分</a>
+      <a href="/timeline" data-route>时间线</a>
+      <a href="/about" data-route aria-current="page">关于小站</a>
+    </nav>
+  </div>
+</div>
+  <main class="about-page">
+    <section class="about-story" aria-labelledby="about-title">
+      <div class="about-art"><img src="/media/about-sakura.webp" alt=""><canvas id="about-scene" aria-hidden="true" hidden></canvas></div>
+      <div class="shell about-story-inner">
+        <div class="about-heading">
+          <h1 id="about-title">关于小站</h1>
+          <p class="about-intro" data-site-value="about" data-site-optional hidden></p>
+          <a class="about-back" data-route href="/collection">去看动漫碎碎念 <span aria-hidden="true">↗</span></a>
+          <button type="button" class="outline" data-site-edit hidden>编辑小站</button>
+        </div>
+      </div>
+    </section>
+    <div class="shell about-details">
+      <p id="about-status" class="collection-status" role="status">读取小站资料中…</p>
+      <div class="about-content">
+        <section data-site-optional hidden><h2>站长介绍</h2><p data-site-value="owner"></p></section>
+        <section data-site-optional hidden><h2>兴趣和爱好</h2><p data-site-value="interests"></p></section>
+        <section data-site-optional hidden><h2>联系和相关链接</h2><p data-site-value="contact"></p></section>
+      </div>
+    </div>
+  </main>
+<footer><div class="shell footer-inner">
+  <a class="brand" href="/#top" data-route><img class="brand-avatar" src="/media/site-avatar.webp" alt="" width="32" height="32"><span lang="ja">オタクのひみつきち</span></a>
+  <ul class="site-source-links" aria-label="素材来源"></ul>
+</div></footer>
+  <dialog id="login-dialog" aria-labelledby="login-title">
+    <form id="login-form">
+      <div class="dialog-heading"><h2 id="login-title">站长入口</h2><button type="button" class="close" data-close aria-label="关闭">×</button></div>
+      <label>后台访问密钥<input id="key" type="password" required maxlength="256" autocomplete="current-password"></label>
+      <p class="form-error" id="login-error" role="alert"></p>
+      <div class="dialog-actions"><button class="primary" type="submit">进入后台</button></div>
+    </form>
+  </dialog>
+  <dialog id="site-settings" aria-labelledby="site-settings-title">
+    <form id="site-form">
+      <div class="dialog-heading"><h2 id="site-settings-title">编辑小站</h2><button type="button" class="close" data-close aria-label="关闭">×</button></div>
+      <label>侧栏简介<input name="tagline" maxlength="140"></label>
+      <label>关于小站<textarea name="about" rows="5" maxlength="3600"></textarea></label>
+      <label>站长介绍<input name="owner" maxlength="140"></label>
+      <label>兴趣和爱好<textarea name="interests" rows="3" maxlength="900"></textarea></label>
+      <label>联系和相关链接<textarea name="contact" rows="3" maxlength="500" spellcheck="false"></textarea></label>
+      <label>侧栏图片<input name="banner" type="file" accept="image/jpeg,image/png,image/webp"></label>
+      <img class="site-banner-preview" id="site-banner-preview" src="/media/neon.webp" alt="侧栏图片预览">
+      <label class="settings-check"><input name="resetBanner" type="checkbox">恢复默认图片</label>
+      <p class="form-error" id="site-error" role="alert"></p>
+      <div class="dialog-actions"><button class="outline" data-close type="button">取消</button><button class="primary" type="submit">保存小站资料</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
