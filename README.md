@@ -16,13 +16,12 @@ npm start
 
 ## 模块
 
-- [网页交互](https://github.com/loikura/yorunote-web-interactions) · 侧边导航、拖动、主题和过场。
-- [分层插画动效](https://github.com/loikura/yorunote-illustration-motion) · 局部动画、粒子与拼贴。
-- [放映室](https://github.com/loikura/yorunote-screening-room) · 轮播和胶片翻页。
-- [制作站](https://github.com/loikura/yorunote-anime-studio) · 排行、追番档案、喜好表和导出。
-- [评分及同步](https://github.com/loikura/yorunote-anime-rankings) · 评分来源、中文标题、缓存和榜单。
-- [播出时间线](https://github.com/loikura/yorunote-airing-timeline) · 搜索、日期刻度和滚轮横移。
-- [像素街景](https://github.com/loikura/yorunote-pixel-street) · 响应式背景与霓虹动画。
+- [网页交互](https://github.com/loikura/web-interactions) · 侧边导航、拖动、主题和过场。
+- [分层插画动效](https://github.com/loikura/illustration-motion) · 局部动画、粒子与拼贴。
+- [放映室](https://github.com/loikura/screening-room) · 轮播和胶片翻页。
+- [番剧工具箱](https://github.com/loikura/anime-toolkit) · 制作站、评分同步、中文片名和图像导出。
+- [播出时间线](https://github.com/loikura/airing-timeline) · 搜索、日期刻度和滚轮横移。
+- [像素街景](https://github.com/loikura/pixel-street) · 响应式背景与霓虹动画。
 
 装配脚本只复制这些模块的 `public/` 与 `server/` 源文件。请按模块 README 放入自己有权使用的封面、字体、背景或过场素材。原站的数据库、个人媒体和第三方动画资源未收入源码仓库。
 
